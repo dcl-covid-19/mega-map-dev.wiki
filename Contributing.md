@@ -66,7 +66,7 @@ The short version goes like this:
 
 - **Fork** - create a fork of [`mega-map-dev` on GitHub](https://github.com/dcl-covid-19/mega-map-dev)
 
-  ![Fork the repository](/covid-19-support/src/images/Fork.png)
+  ![Fork the repository](https://github.com/dcl-covid-19/mega-map-dev/blob/staging/wiki/images/Fork.png)
 
 - **Clone** - when GitHub has created your fork, you can clone it in your favorite Git tool
 
@@ -85,7 +85,7 @@ The short version goes like this:
 
 - **Create a pull request** - you're ready to send us your changes. GitHub will have picked up on the new branch you've just pushed and will offer to create a [Pull Request](#pull-requests). Click that green button and away you go.
 
-![Create a pull request](/covid-19-support/src/images/createpullrequest.png)
+![Create a pull request](https://github.com/dcl-covid-19/mega-map-dev/blob/staging/wiki/images/createpullrequest.png)
 
     Note: If you just need some feedback to progress - you can make use of GitHub's draft pull request status, detailed [here](https://github.blog/2019-02-14-introducing-draft-pull-requests/))
 
