@@ -1,5 +1,5 @@
 # Bay Area Community Resources
-<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->https://github.com/dcl-covid-19/mega-map-dev/wiki/_new
+<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-10-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
